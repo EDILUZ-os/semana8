@@ -1,0 +1,5 @@
+ No exponer datos personales de los usuarios.
+ Utilizar contraseñas seguras.
+ Proteger las credenciales de acceso.
+Registrar y monitorear accesos al sistema.
+ Limitar el acceso a información sensible.
